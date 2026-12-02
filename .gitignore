@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+uploaded_clothes/
+wardrobe_db.json
+.idea/

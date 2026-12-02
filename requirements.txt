@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+rembg
+onnxruntime
+pillow
+google-genai
+pydantic
+python-dotenv
+streamlit
+requests
